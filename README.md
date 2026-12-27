@@ -2,8 +2,6 @@
 
 Game suit (batu-gunting-kertas) melawan komputer dengan pengenalan gestur tangan berbasis deep learning.
 
-**Demo langsung:** (isi setelah deploy)
-
 ## Deskripsi Proyek
 
 ### Latar Belakang
@@ -151,7 +149,7 @@ Data tidak disertakan di repositori. Notebook mengunduhnya otomatis dari Hugging
 
 ## Demo
 
-Tautan: (isi setelah deploy)
+Tautan: https://jankenpro-ai-b2kmkg499dzdzjlm2k4tfa.streamlit.app/
 
 ## Pembuat
 
