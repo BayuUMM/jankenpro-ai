@@ -1,0 +1,3 @@
+Model,Akurasi,F1 (macro),Parameter,Inferensi (ms/gambar),Waktu training (menit)
+Custom CNN,0.9511,0.9511,259139,1.4165,10.5543
+MobileNetV2,0.9567,0.9566,2261827,3.929,4.3423
